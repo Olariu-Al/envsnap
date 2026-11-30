@@ -1,0 +1,17 @@
+{
+  "name": "envsnap",
+  "version": "0.1.0",
+  "description": "Version control for .env files, stored in a 1Claw vault: log, diff and rollback by key name, never by value",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "bin": { "envsnap": "src/envsnap.ts" },
+  "scripts": {
+    "envsnap": "node src/envsnap.ts",
+    "build": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --test test/smoke.test.ts"
+  },
+  "dependencies": { "@1claw/sdk": "^0.63.7" },
+  "devDependencies": { "@types/node": "^22.20.7", "typescript": "^5.9.3" }
+}
