@@ -75,7 +75,7 @@ The tests check that values never appear in `push`, `log`, `diff` or `rollback` 
 metadata call, that `run` hides the vault key from the child, that bad input is rejected before any API call, and
 that a 402 stops the run.
 
-To re-record the demo: `vhs demo.tape` (needs [VHS](https://github.com/charmbracelet/vhs)). 1Claw keeps version
+To re-record the demo: `vhs docs/demo.tape` (needs [VHS](https://github.com/charmbracelet/vhs)). 1Claw keeps version
 numbers after a delete, so use a project name you have not pushed before.
 
 ## License
